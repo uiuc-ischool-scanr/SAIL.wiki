@@ -5,7 +5,7 @@ The incremental learning aspect of SAIL is utilized when you can update an exist
 * Update the model using the new labels or an already exiting labeled data.
 
 ## Label change
-
+![Label Change](images/ChangeLabel.png)
 In order to change the label after doing a prediction do the following:
 * Double click the label and it will show the list of possible labels.
 * Choose the correct label.
@@ -13,7 +13,7 @@ In order to change the label after doing a prediction do the following:
 * If you want to update the model with your new data click **Next**
 
 ## Updating the model
-
+![Model Update](images/ModelUpdate.png)
 In order to update the model with the new data just click the **Retrain** button
 Once the model is updated it will be saved into the updates folder in your output folder.
 The GUI will also show how the model improved using 10 batches of the updated data.
