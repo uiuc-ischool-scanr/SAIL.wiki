@@ -12,15 +12,16 @@ Obama for the win	prezcrat	233
 ```
 
 After opening the executable, you will be presented by the following screen:
+![SAIL screen](images/Page1.PNG)
 
 * Select the input folder and an output folder.
 * Select the column labels from the respective drop downs options. (Make sure that the correct column containing the tweet text is required to be mapped to the tweet_text label)
 * You can either make prediction using a default model trained by us on SEMEVAL 2013 dataset or you can give a path to a model trained by you using steps in Train Model page. 
 
 The screen should look similar to the one below.
-
+![Custom Model Selection](images/CustomModel.png)
 The next page will show you the predictions like this:
-
+![SAIL prediction screen](images/Prediction.PNG)
 
 If your input folder contains multiple files then predictions for each file can be seen by selecting the respective file from the drop down above.
 
